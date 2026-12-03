@@ -1,0 +1,189 @@
+@import url('https://fonts.googleapis.com/css2?family=Huninn&display=swap');
+
+html, body { margin: 0; }
+body { background: #08080C; user-select: none; }
+
+.panel {
+ display: flex;
+ gap: 10px;
+ padding: 10px;
+ min-height: 0
+/* типо panel main и panel sub были в одной строке*/
+}
+
+.panel_main { 
+flex: 1;
+gap: 25px;
+padding: 30px;
+display: flex;
+margin-top: 10px;
+border-radius: 8px;
+background-color:#0F0F13;
+/* основная панель */
+}
+
+.panel_sub { 
+flex: 0 0 100px;
+width: 100px;
+
+margin-top: 10px;
+margin-left: 10px;
+border-radius: 8px;
+background-color:#0F0F13;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;   
+  gap: 15px;            
+  padding: 15px 0;
+/* панель слева с настройками */
+}
+
+
+
+.btn {
+ width: 120px;
+ height: 50px;
+ background-color:#E44C2D;
+ cursor: pointer;
+ border-color: black;
+ border-radius: 14px;
+ color:#FFFFFE;
+font-family: 'Huninn', sans-serif;
+font-size: 13px;
+font-weight: 650;
+border: 0;
+/* кнопочки красные */
+}
+
+.btni {
+  display: flex;
+  align-items: center;
+  justify-content: center; 
+  width: 70px;
+  height: 70px;
+  border: 0;
+  background: transparent;
+  border-radius: 13px;
+  cursor: pointer;
+  transition: background-color .15s ease-in;
+  flex-shrink: 0;
+/* кнопочки справа с картинками */
+}
+
+.stats {  
+display: flex;
+justify-content: flex-end;
+gap: 4px;
+margin-top: 20px;
+margin-right: 30px;
+padding: 8px;
+flex-wrap: wrap; 
+align-items: center; 
+gap: 8px; 
+/* фэпэсы гб состояние и тд и тп, короче заебал, даун, это чтобы нихуя не съежало влева вправо и тд */
+}
+
+.names {
+    color: gray;
+    font-size: 15px;
+    font-family: 'Huninn', sans-serif;
+        font-weight: 400;
+        margin-left: 30px;
+/* фэпэсы гб состояние и тд,  */
+}
+
+.sam {
+    color: white;
+    font-size: 15px;
+    font-family: 'Huninn', sans-serif;
+        font-weight: 450;
+/* сэм альтман */
+}
+
+.fps {
+        color: white;
+    font-size: 15px;
+    font-family: 'Huninn', sans-serif;
+        font-weight: 450;
+/* фэпээсы */
+}
+
+.time {
+        color: white;
+    font-size: 15px;
+    font-family: 'Huninn', sans-serif;
+        font-weight: 450;
+/* сосни хуйца, а тут время */
+}
+
+
+.status {
+        color: green;
+    font-size: 15px;
+    font-family: 'Huninn', sans-serif;
+        font-weight: 450;
+/* статус сервера */
+}
+
+
+.imgb {
+    height: 30px;
+    width: 30px;
+
+  display: block;
+  filter: brightness(0) invert(1);
+transition: transform .15s ease;  
+/* картинка в кнопке */  
+}
+
+.btni:hover .imgb {
+    transform: scale(1.25);  /* ← увеличиваем иконку на 25% */
+}
+
+.btni:active .imgb {
+        transform: scale(1.0);
+}
+
+.btni:hover {
+background-color:rgba(255, 255, 255, 0.2);
+border:#FFFFFE 1px solid;
+/* при наведении на кнопку анимка */
+}
+
+.main {
+    color: white;
+    font-size: 25px;
+    font-weight: 400;
+    font-family: 'Huninn', sans-serif;
+    margin-top: 20px;
+        margin-left: 20px;
+/* заголовок */
+}
+
+.submain {
+    color: grey;
+    font-family: 'Huninn', sans-serif;
+    font-size: 20px;
+    font-weight: 300;
+        margin-left: 20px;
+/* подзаголовок */
+}
+
+.servn {
+flex: 1;
+
+    background-color: #16161A;
+    border-radius: 30px;
+      gap: 50px;
+        position: relative;
+  display: inline-block;
+/* короче ну тут типо это он самое вот это, ты понял */
+}
+
+hr {
+  border: none;          /* убираем стандартную рамку */
+  border-top: 6px solid #0F0F13;
+  margin: 20px 0;        /* отступы сверху/снизу */
+}
+
